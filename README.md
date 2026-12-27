@@ -553,6 +553,7 @@
 * [Sulman Baig](https://sulmanweb.com/) ([rss](https://sulmanweb.com/rss.xml))
 * [Suraj Mishra](https://monorails.substack.com/) ([rss](https://monorails.substack.com/feed))
 * [Swapnil Gourshete (RailsExamples)](https://railsexamples.com/index.html)
+* [Syed Aslam](https://syedaslam.com/) ([rss](https://syedaslam.com/rss.xml))
 * [Tejas Bubane](https://tejasbubane.github.io/tags/ruby/) ([rss](https://tejasbubane.github.io/rss.xml))
 * [Tekin Süleyman](https://tekin.co.uk/writing/) ([rss](https://tekin.co.uk/atom.xml))
 * [Thomas Countz](https://thomascountz.com/) ([rss](https://thomascountz.com/atom.xml))

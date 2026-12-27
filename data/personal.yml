@@ -1159,6 +1159,9 @@
   rss: https://monorails.substack.com/feed
 - name: Swapnil Gourshete (RailsExamples)
   url: https://railsexamples.com/index.html
+- name: Syed Aslam
+  url: https://syedaslam.com/
+  rss: https://syedaslam.com/rss.xml
 - name: Tejas Bubane
   url: https://tejasbubane.github.io/tags/ruby/
   rss: https://tejasbubane.github.io/rss.xml
