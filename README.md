@@ -29,6 +29,7 @@
 * [Hotwire Weekly](https://www.hotwireweekly.com/) ([rss](https://www.hotwireweekly.com/rss.xml))
 * [Joe Masilotti's newsletter](https://masilotti.com/newsletter/) ([rss](https://masilotti.com/feed.xml))
 * [One Ruby Thing](https://andycroll.com/ruby) ([rss](https://andycroll.com/index.xml))
+* [RailsRevelry](https://railsrevelry.substack.com/) ([rss](https://railsrevelry.substack.com/feed))
 * [Ruby Around the World Newsletter](https://rubyaroundtheworld.com/)
 * [Ruby Biscuit](https://www.rubybiscuit.fr/) ([rss](https://www.rubybiscuit.fr/feed))
 * [Ruby Daily](https://rubydaily.org/) ([rss](https://rubydaily.org/feeds_subdomain/RubyDaily/))

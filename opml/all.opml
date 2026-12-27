@@ -3,7 +3,7 @@
   <head>
     <title>Subscriptions</title>
     <dateCreated>Sat, 30 Aug 2025 11:45:00 +1200</dateCreated>
-    <dateModified>Wed, 30 Sep 2026 11:29:43 +0300</dateModified>
+    <dateModified>Sun, 27 Dec 2026 18:12:18 +0530</dateModified>
   </head>
   <body>
     <outline text='Awesome Ruby Blogs: community'>
@@ -148,6 +148,7 @@
       <outline type='rss' text='Hotwire Weekly' xmlUrl='https://www.hotwireweekly.com/rss.xml'/>
       <outline type='rss' text='Joe Masilotti&apos;s newsletter' xmlUrl='https://masilotti.com/feed.xml'/>
       <outline type='rss' text='One Ruby Thing' xmlUrl='https://andycroll.com/index.xml'/>
+      <outline type='rss' text='RailsRevelry' xmlUrl='https://railsrevelry.substack.com/feed'/>
       <outline type='rss' text='Ruby Biscuit' xmlUrl='https://www.rubybiscuit.fr/feed'/>
       <outline type='rss' text='Ruby Daily' xmlUrl='https://rubydaily.org/feeds_subdomain/RubyDaily/'/>
       <outline type='rss' text='Ruby on Rails - Monthly' xmlUrl='https://sajjadumar.substack.com/feed'/>
