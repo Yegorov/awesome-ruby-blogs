@@ -3,7 +3,7 @@
   <head>
     <title>Subscriptions</title>
     <dateCreated>Sat, 30 Aug 2025 11:45:00 +1200</dateCreated>
-    <dateModified>Wed, 30 Sep 2026 11:29:43 +0300</dateModified>
+    <dateModified>Sun, 27 Dec 2026 18:21:47 +0530</dateModified>
   </head>
   <body>
     <outline text='Awesome Ruby Blogs: personal'>
@@ -337,6 +337,7 @@
       <outline type='rss' text='Stuart Frost' xmlUrl='https://www.stufro.com/%20/feed.xml'/>
       <outline type='rss' text='Sulman Baig' xmlUrl='https://sulmanweb.com/rss.xml'/>
       <outline type='rss' text='Suraj Mishra' xmlUrl='https://monorails.substack.com/feed'/>
+      <outline type='rss' text='Syed Aslam' xmlUrl='https://syedaslam.com/rss.xml'/>
       <outline type='rss' text='Tejas Bubane' xmlUrl='https://tejasbubane.github.io/rss.xml'/>
       <outline type='rss' text='Tekin Süleyman' xmlUrl='https://tekin.co.uk/atom.xml'/>
       <outline type='rss' text='Thomas Countz' xmlUrl='https://thomascountz.com/atom.xml'/>

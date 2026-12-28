@@ -21,6 +21,9 @@
 - name: One Ruby Thing
   url: https://andycroll.com/ruby
   rss: https://andycroll.com/index.xml
+- name: RailsRevelry
+  url: https://railsrevelry.substack.com/
+  rss: https://railsrevelry.substack.com/feed
 - name: Ruby Around the World Newsletter
   url: https://rubyaroundtheworld.com/
 - name: Ruby Biscuit
